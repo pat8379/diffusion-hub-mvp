@@ -1,0 +1,25 @@
+{
+    "compilerOptions": {
+      "baseUrl": ".",
+      "paths": {
+        "@src": ["./src"],
+        "@api": ["./src/api"],
+        "@components": ["./src/components"],
+        "@common": ["./src/components/_common"],
+        "@desktop": ["./src/components/_desktop"],
+        "@config": ["./src/config"],
+        "@mutations": ["./src/mutations"],
+        "@pages": ["./src/pages"],
+        "@queries": ["./src/queries"],
+        "@routes": ["./src/routes"],
+        "@utils": ["./src/utils"],
+        "@libs": ["./src/libs"],
+        "@hooks": ["./src/utils/hooks"],
+        "@queryClient": ["./src/queryClient"],
+        "@constants": ["./src/constants"],
+        "@enums": ["./src/enums"],
+        "@queryTypes": ["./src/queries/types"]
+      }
+    }
+  }
+  
